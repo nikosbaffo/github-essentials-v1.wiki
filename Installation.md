@@ -2,11 +2,11 @@ Questa è la paggina di istallazione di github-essentials-v2.
 
 ## Iniziamo
 
-metodo alternativo andare [[here|installation#alternative/methods]].
+metodo alternativo andare [[here|installation#alternative-methods]].
 
 ## contributo 
 
-
+## alternative methods
 Qui la lista del metodo di istallazione alternativo
 
 1. qualcosa
